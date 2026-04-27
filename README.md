@@ -1,0 +1,2 @@
+# openshortcut
+Open source project
